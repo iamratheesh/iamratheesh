@@ -1,219 +1,205 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=230&color=0:0F2027,100:00FF9C&text=RATHEESH%20R&fontColor=fff&fontSize=56&fontAlign=15&fontAlignY=40&desc=%3E%20AI-Focused%20Full%20Stack%20Engineer_&descAlign=15&descAlignY=62&descSize=18&animation=fadeIn" width="100%"/>
-
-</div>
-
-<div align="center">
-
 ```
-┌──────────────────────────────────────────────────────────────────┐
-│  ratheesh@dev-machine  ~  $  whoami                               │
-└──────────────────────────────────────────────────────────────────┘
+██████╗  █████╗ ████████╗██╗  ██╗███████╗███████╗███████╗██╗  ██╗    ██████╗ 
+██╔══██╗██╔══██╗╚══██╔══╝██║  ██║██╔════╝██╔════╝██╔════╝██║  ██║    ██╔══██╗
+██████╔╝███████║   ██║   ███████║█████╗  █████╗  ███████╗███████║    ██████╔╝
+██╔══██╗██╔══██║   ██║   ██╔══██║██╔══╝  ██╔══╝  ╚════██║██╔══██║    ██╔══██╗
+██║  ██║██║  ██║   ██║   ██║  ██║███████╗███████╗███████║██║  ██║    ██║  ██║
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝    ╚═╝  ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=680&lines=building+agentic+AI+%2B+RAG+systems...;shipping+React.js+%2F+Next.js+%2F+Node.js...;1.5%2B+yrs+turning+ideas+into+production+code;always+compiling%2C+never+finished." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=AI-Focused+Full+Stack+Engineer;building+agentic+AI+%2B+RAG+systems;React.js+%2F+Next.js+%2F+Node.js+%2F+LangGraph;1.5%2B+yrs+shipping+production+code" alt="Typing SVG"/>
 
-<a href="mailto:ratheesh.r@increscotech.com"><img src="https://img.shields.io/badge/-ratheesh.r@increscotech.com-0F2027?style=flat-square&logo=gmail&logoColor=00FF9C&labelColor=0F2027"/></a>
-<img src="https://komarev.com/ghpvc/?username=iamratheesh&label=visitors&color=00FF9C&style=flat-square&labelColor=0F2027"/>
-<img src="https://img.shields.io/badge/status-shipping-00FF9C?style=flat-square&labelColor=0F2027"/>
+<sub>📡 <img src="https://komarev.com/ghpvc/?username=iamratheesh&color=39FF14&style=flat-square&label=profile+hits"/> · <a href="mailto:ratheesh.r@increscotech.com">ratheesh.r@increscotech.com</a></sub>
 
 </div>
 
 <br/>
 
-## `$ cat about.md`
+```
+[  OK  ] Booting ratheesh-os v1.5.0 ...
+[  OK  ] Mounted /dev/react + /dev/next + /dev/node
+[  OK  ] Loaded kernel modules: langchain, langgraph, rag-pipeline
+[  OK  ] Started service: incresco-technology-solutions.service
+[  OK  ] Reached target production-ready.target
+[ INFO ] Ratheesh R is now online.
+```
+
+<br/>
+
+### `about.ts`
+
+```typescript
+interface Engineer {
+  name: string;
+  title: string;
+  focus: string[];
+  experience: string;
+  education: string;
+  currentlyBuilding: string;
+  philosophy: string;
+}
+
+const ratheesh: Engineer = {
+  name: "Ratheesh R",
+  title: "SDE 1 @ Incresco Technology Solutions",
+  focus: ["Agentic AI", "RAG Pipelines", "Full-Stack Architecture"],
+  experience: "1.5+ years across production-grade SaaS platforms",
+  education: "B.Tech, AI & Data Science — SNS College of Engineering",
+  currentlyBuilding: "distributed, high-throughput Next.js systems",
+  philosophy: "clean architecture + intelligent systems > clever hacks",
+};
+
+export default ratheesh;
+```
+
+<br/>
+
+### `experience.json`
+
+```json
+[
+  {
+    "role": "Software Development Engineer 1",
+    "company": "Incresco Technology Solutions Pvt. Ltd.",
+    "period": "Mar 2026 — Present",
+    "highlights": [
+      "Architecting Next.js apps with unified, multi-platform workflows",
+      "Real-time state management + context-driven UI rendering",
+      "Cross-platform compatibility patterns, reduced code duplication"
+    ]
+  },
+  {
+    "role": "Junior Full Stack Developer",
+    "company": "One to Infinity Solutions Pvt Ltd",
+    "period": "Aug 2025 — Dec 2025",
+    "highlights": [
+      "Built AI-powered apps on RAG pipelines + agentic AI",
+      "Owned architecture, frontend, backend APIs, and deployment",
+      "Integrated LangChain / LangGraph into modular codebases"
+    ]
+  },
+  {
+    "role": "Software Associate Intern",
+    "company": "SNS Square Consultancy Services Pvt Ltd",
+    "period": "May 2024 — Jul 2025",
+    "highlights": [
+      "Shipped production features across two full product versions",
+      "Leveled up on responsive design + clean code architecture"
+    ]
+  }
+]
+```
+
+<br/>
+
+### `stack.diff`
+
+```diff
+  # frontend
++ React.js         Next.js          TypeScript
++ Redux            Tailwind CSS     Material UI
+
+  # backend
++ Node.js          Express.js       Python (FastAPI)
++ REST APIs        WebSockets       Scalable Architecture
+
+  # ai / ml
++ LangChain        LangGraph        RAG Pipelines
++ Agentic AI       GenAI            Prompt Engineering
+
+  # data + infra
++ MongoDB          PostgreSQL       MySQL
++ Redis            Docker           Git / GitHub
+
+! currently exploring: Solidity · Web3 · WebGL
+```
+
+<br/>
+
+### `projects/`
 
 <table>
 <tr>
-<td width="32%" valign="top">
+<td width="50%" valign="top">
 
-```
-     .-'''-.
-    /  o o  \
-   |    ▽    |
-    \  ___  /
-     '-----'
-   [ RATHEESH.R ]
+**`email-campaign-platform/`**
+```yaml
+type: Distributed infrastructure
+problem: High-throughput bulk email automation
+solution:
+  - Monorepo architecture, load-balanced infra
+  - Redis caching + distributed message queues
+  - Rate limiting & retry strategies
+  - Gmail API + SMTP multi-channel delivery
+stack: [Node.js, Redis, Queues, Gmail API]
 ```
 
 </td>
-<td width="68%" valign="top">
+<td width="50%" valign="top">
 
+**`career-compass/`**
 ```yaml
-os:            Human, v23
-shell:         curiosity --mode=relentless
-role:          SDE 1 @ Incresco Technology Solutions
-focus:         Agentic AI · RAG Pipelines · Full-Stack Engineering
-experience:    1.5+ yrs / production-grade SaaS platforms
-education:     B.Tech AI & Data Science, SNS College of Engineering
-uptime:        currently architecting distributed Next.js systems
+type: AI-powered learning roadmap platform
+problem: No personalized career/learning guidance
+solution:
+  - RAG + LangGraph analyzes student profiles
+  - Generates personalized role recommendations
+  - Structured, adaptive learning roadmaps
+stack: [LangChain, LangGraph, FastAPI, React.js]
 ```
 
 </td>
 </tr>
 </table>
 
-I like building at the point where **clean engineering meets intelligent systems** — RAG pipelines, agentic workflows, LLM-integrated products — then wrapping all of it in fast, well-architected front ends that don't fall over past the demo.
-
 <br/>
 
-## `$ git log --oneline --graph --author="Ratheesh"`
+### `top_languages.sh`
 
-```
-* 7f3a921 (HEAD -> main, origin/present) Mar 2026 — SDE 1 @ Incresco Technology Solutions
-│         Architecting Next.js apps with unified multi-platform workflows,
-│         real-time state management & cross-platform compatibility patterns.
-│
-* 2c8e410 Aug 2025 — Junior Full Stack Developer @ One to Infinity Solutions
-│         Built AI-powered apps on RAG pipelines + agentic AI (LangChain, LangGraph),
-│         owned architecture → frontend → backend APIs → deployment.
-│
-* 9a1d0f7 May 2024 — Software Associate Intern @ SNS Square Consultancy
-          Shipped production features across two full product versions;
-          leveled up on responsive design & clean code architecture.
-```
-
-<br/>
-
-## `$ tree ./tech-stack`
-
-```
-tech-stack
-├── frontend/
-│   ├── react.js
-│   ├── next.js
-│   ├── typescript
-│   ├── redux
-│   ├── tailwindcss
-│   └── material-ui
-├── backend/
-│   ├── node.js
-│   ├── express.js
-│   ├── python (fastapi)
-│   └── rest · websockets
-├── ai-ml/
-│   ├── langchain
-│   ├── langgraph
-│   ├── rag-pipelines
-│   └── prompt-engineering
-├── data/
-│   ├── mongodb
-│   ├── postgresql
-│   ├── mysql
-│   └── redis
-└── devops/
-    ├── docker
-    ├── git · github
-    └── vercel · netlify
+```text
+JavaScript / TypeScript  ████████████████████░░░░  78%
+Python                   ████████████░░░░░░░░░░░░  46%
+HTML / CSS               ██████████░░░░░░░░░░░░░░  38%
+Other                    ████░░░░░░░░░░░░░░░░░░░░  14%
 ```
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,nodejs,express,py,fastapi,mongodb,postgres,mysql,redis,docker,git,figma&theme=dark" />
-
+<sub>live stats below, pulled directly from GitHub's API</sub>
+<br/><br/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=iamratheesh&show_icons=true&hide_border=true&hide_title=true&bg_color=0D1117&icon_color=39FF14&text_color=c9d1d9&ring_color=39FF14"/>
+<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=iamratheesh&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e"/>
 </div>
 
 <br/>
 
-## `$ ls ./featured-projects --long`
+### `contact.json`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**`📧 email-campaign-platform/`**
-```bash
-$ cat README.md
+```json
+{
+  "email": "ratheesh.r@increscotech.com",
+  "github": "iamratheesh",
+  "twitter": "@iamratheeshev",
+  "instagram": "@iamratheeshev",
+  "youtube": "iamratheesheveloper"
+}
 ```
-> Distributed, high-throughput bulk email automation platform. Monorepo architecture with load-balanced infra, message queues, Redis caching, rate limiting & retry strategies. Multi-channel delivery via Gmail API + SMTP with production-grade monitoring.
-
-`Node.js` `Redis` `Message Queues` `Gmail API` `Distributed Systems`
-
-</td>
-<td width="50%" valign="top">
-
-**`🧭 career-compass/`**
-```bash
-$ cat README.md
-```
-> AI-powered learning roadmap platform. RAG + LangGraph engine analyzes student profiles to generate personalized role recommendations and structured learning paths. Full-stack build: FastAPI backend, React.js frontend.
-
-`LangChain` `LangGraph` `FastAPI` `React.js` `RAG`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## `$ ./run_stats.sh`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iamratheesh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&ring_color=00FF9C"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamratheesh&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=c9d1d9"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iamratheesh&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e"/>
-
-</div>
-
-<details>
-<summary><b>📈 contribution snake (click to set up on your repo)</b></summary>
-<br/>
-
-Add this GitHub Action to your profile repo to generate an animated snake that eats your contribution graph, then drop the output image below:
-
-```yaml
-# .github/workflows/snake.yml
-name: generate snake
-on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch: {}
-  push:
-    branches: [ main ]
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: iamratheesh
-          outputs: dist/github-contribution-grid-snake.svg
-      - uses: actions/upload-artifact@v4
-        with: { name: github-contribution-grid-snake.svg, path: dist }
-      - uses: crazy-max/ghaction-github-pages@v4
-        with: { target_branch: output, build_dir: dist }
-        env: { GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} }
-```
-
-```md
-![snake](https://raw.githubusercontent.com/iamratheesh/iamratheesh/output/github-contribution-grid-snake.svg)
-```
-
-</details>
-
-<br/>
-
-## `$ curl -s connect/socials`
-
-<div align="center">
-
-<a href="https://github.com/iamratheesh"><img src="https://img.shields.io/badge/GitHub-0F2027?style=flat-square&logo=github&logoColor=00FF9C&labelColor=0F2027"/></a>
-<a href="https://www.instagram.com/iamratheeshev/"><img src="https://img.shields.io/badge/Instagram-0F2027?style=flat-square&logo=instagram&logoColor=00FF9C&labelColor=0F2027"/></a>
-<a href="https://twitter.com/iamratheeshev"><img src="https://img.shields.io/badge/Twitter-0F2027?style=flat-square&logo=twitter&logoColor=00FF9C&labelColor=0F2027"/></a>
-<a href="https://www.youtube.com/c/iamratheesheveloper"><img src="https://img.shields.io/badge/YouTube-0F2027?style=flat-square&logo=youtube&logoColor=00FF9C&labelColor=0F2027"/></a>
-<a href="mailto:ratheesh.r@increscotech.com"><img src="https://img.shields.io/badge/Email-0F2027?style=flat-square&logo=gmail&logoColor=00FF9C&labelColor=0F2027"/></a>
+[GitHub](https://github.com/iamratheesh) · [Twitter](https://twitter.com/iamratheeshev) · [Instagram](https://www.instagram.com/iamratheeshev/) · [YouTube](https://www.youtube.com/c/iamratheesheveloper) · [Email](mailto:ratheesh.r@increscotech.com)
 
 </div>
 
 <br/>
 
 ```
-$ echo "thanks for stopping by — now go build something."
-thanks for stopping by — now go build something.
-$ exit
+$ echo "thanks for reading the source. now go ship something."
+thanks for reading the source. now go ship something.
+$ shutdown -h now
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=100&color=0:00FF9C,100:0F2027&section=footer" width="100%"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:0F2027,100:39FF14&section=footer" width="100%"/>
+</div>
